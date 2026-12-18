@@ -27,4 +27,4 @@ Cada arquivo registra uma decisão de arquitetura: contexto, decisão e consequ�
 - **Autenticação em detalhe:** segundo fator (TOTP), recuperação de senha sem e-mail configurado.
 - **Distribuição do app mobile:** publicar nas lojas ou só instruções de build; o build de iOS exige macOS ou um serviço de build.
 - **Idiomas:** português e inglês desde o início, ou só português no começo.
-- **Desenho da logo** (o conceito já está no [0012](0012-paleta-tipografia-e-logo.md)) e **domínio** do projeto.
+- **Domínio** do projeto.

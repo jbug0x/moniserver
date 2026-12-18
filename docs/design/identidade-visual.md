@@ -118,13 +118,24 @@ Regras:
 
 ## Logo
 
-Conceito: **pulso**. Uma linha de batimento cardíaco (o sinal de vida do servidor) em **ciano** cortando um bloco de servidor em **índigo**.
+Conceito: **pulso**. Uma linha de batimento cardíaco (o sinal de vida do servidor) em **ciano-300** atravessando um bloco de servidor em **índigo** (degradê do índigo-600 para o índigo-700), com duas ranhuras de rack (índigo-800) e um LED em cada uma.
 
-Precisa funcionar em:
+O pulso fica **inteiro dentro do bloco**: assim a logo é a mesma nos temas claro e escuro, sem cor de ciano sobre fundo branco (contraste 1,8). O ciano-300 sobre o índigo-700 tem contraste 4,4.
 
-- **Favicon (16 px):** o pulso tem de continuar legível; se não der, uma versão simplificada só com o pulso.
-- **Ícone do app** (iOS e Android).
-- **Cabeçalho do painel**, ao lado do nome `moniserver` em minúsculas.
-- **Fundo claro e escuro.**
+### Arquivos (`docs/design/img/`)
 
-O desenho da logo ainda será feito; quando existir, os arquivos ficam em `docs/design/img/` e este documento ganha as regras de uso.
+| Arquivo                                               | Uso                                                                                                  |
+| ----------------------------------------------------- | ---------------------------------------------------------------------------------------------------- |
+| `logo.svg`                                            | Marca completa, de 48 px para cima: cabeçalho do painel, site, documentação                          |
+| `favicon.svg`, `favicon-32.png`, `favicon-16.png`     | Marca simplificada, de 16 a 32 px: favicon e aba do navegador                                        |
+| `logo-horizontal-escuro.svg`                          | Marca + nome, sobre fundo escuro ("server" em ciano-300)                                             |
+| `logo-horizontal-claro.svg`                           | Marca + nome, sobre fundo claro ("server" em índigo-700)                                             |
+| `icone-app.svg`, `icone-app-1024.png`, `-512`, `-192` | Ícone do app e do PWA: quadrado cheio, **sem cantos arredondados** (iOS e Android aplicam a máscara) |
+| `apple-touch-icon-180.png`                            | Atalho na tela inicial do iPhone                                                                     |
+
+### Regras de uso
+
+- **Duas versões, por tamanho:** abaixo de 48 px usa-se a **simplificada** (só o bloco e um pulso mais grosso). Nos tamanhos pequenos, as ranhuras e os LEDs viram ruído.
+- **Nome:** `moniserver` sempre em minúsculas, Inter ExtraBold, com "moni" na cor do texto do tema e "server" em ciano-300 (escuro) ou índigo-700 (claro). Nos arquivos horizontais o texto já está convertido em contornos e não depende da fonte instalada.
+- **Respiro:** em volta da marca, no mínimo um quarto da largura dela livre de outros elementos.
+- **Não fazer:** mudar as cores, tirar o degradê, pôr o pulso para fora do bloco, girar, esticar, aplicar sombra ou contorno, ou colocar a marca sobre foto ou fundo colorido que não seja o fundo de um dos temas.
