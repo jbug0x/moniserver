@@ -6,3 +6,7 @@ Monitoramento de servidores Linux, open source e self-hosted. Em desenvolvimento
 
 [GNU AGPL-3.0](LICENSE). Contribuições exigem a assinatura do
 [CLA](CLA.md); veja [CONTRIBUTING.md](CONTRIBUTING.md).
+
+## Documentação
+
+As decisões de arquitetura estão em [`docs/decisoes/`](docs/decisoes/README.md).
