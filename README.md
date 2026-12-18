@@ -9,4 +9,4 @@ Monitoramento de servidores Linux, open source e self-hosted. Em desenvolvimento
 
 ## Documentação
 
-As decisões de arquitetura estão em [`docs/decisoes/`](docs/decisoes/README.md).
+As decisões de arquitetura estão em [`docs/decisoes/`](docs/decisoes/README.md) e a identidade visual em [`docs/design/`](docs/design/identidade-visual.md).
