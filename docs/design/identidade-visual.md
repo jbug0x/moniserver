@@ -41,7 +41,7 @@ O tema **escuro é o padrão**; o usuário pode trocar para o claro. Cada tema e
 | `ok`            | verde-400    | verde-700    | Servidor online, métrica normal                 |
 | `warning`       | âmbar-400    | âmbar-700    | Perto do limite                                 |
 | `critical`      | vermelho-400 | vermelho-600 | Limite estourado, servidor fora do ar           |
-| `offline`       | neutro-500   | neutro-600   | Agente sem enviar dados                         |
+| `offline`       | neutro-400   | neutro-600   | Agente sem enviar dados                         |
 | `statusSoft`    | degrau 900   | degrau 50    | Fundo de etiqueta de estado (com o texto acima) |
 
 No escuro, os cards se separam do fundo pela **borda**, não por sombra. No claro, vale a sombra suave do Hub: `0 1px 6px 1px rgb(0 0 0 / .10)`, com cantos de 12px.
@@ -50,23 +50,23 @@ No escuro, os cards se separam do fundo pela **borda**, não por sombra. No clar
 
 Medidos sobre o `card` de cada tema. Texto comum exige 4,5 (AA); elementos gráficos, 3.
 
-| Combinação                        | Escuro    | Claro     | Nível                                      |
-| --------------------------------- | --------- | --------- | ------------------------------------------ |
-| `text` sobre `card`               | 12,7      | 15,1      | AAA                                        |
-| `textMuted` sobre `card`          | 5,9       | 5,3       | AA                                         |
-| `primary` sobre `card`            | 5,7       | 5,7       | AA                                         |
-| Branco sobre `primaryButton`      | 5,7       | 5,7       | AA                                         |
-| `accent` sobre `card`             | 6,1       | 7,2       | AA                                         |
-| `ok` sobre `card`                 | 6,3       | 7,0       | AA                                         |
-| `warning` sobre `card`            | 5,8       | 7,6       | AA                                         |
-| `critical` sobre `card`           | 5,4       | 5,9       | AA                                         |
-| `offline` sobre `card`            | 4,2       | 5,3       | Escuro: só ícone e texto grande; claro: AA |
-| Etiqueta de estado (`statusSoft`) | 5,6 a 6,1 | 5,5 a 7,0 | AA (offline: 4,2 no escuro, só com ícone)  |
+| Combinação                        | Escuro    | Claro     | Nível |
+| --------------------------------- | --------- | --------- | ----- |
+| `text` sobre `card`               | 12,7      | 15,1      | AAA   |
+| `textMuted` sobre `card`          | 5,9       | 5,3       | AA    |
+| `primary` sobre `card`            | 5,7       | 5,7       | AA    |
+| Branco sobre `primaryButton`      | 5,7       | 5,7       | AA    |
+| `accent` sobre `card`             | 6,1       | 7,2       | AA    |
+| `ok` sobre `card`                 | 6,3       | 7,0       | AA    |
+| `warning` sobre `card`            | 5,8       | 7,6       | AA    |
+| `critical` sobre `card`           | 5,4       | 5,9       | AA    |
+| `offline` sobre `card`            | 5,9       | 5,3       | AA    |
+| Etiqueta de estado (`statusSoft`) | 5,6 a 6,1 | 4,9 a 7,0 | AA    |
 
 Combinações reprovadas, e por isso proibidas:
 
 - **Texto branco sobre índigo-400** (2,7): no escuro, o índigo-400 é só para links e destaques; o botão usa o índigo-600.
-- **Neutro-500 como texto no tema claro** (3,6): por isso `offline` no claro é neutro-600.
+- **Neutro-500 como texto** (4,2 no escuro, 3,6 no claro): por isso `offline` é neutro-400 no escuro e neutro-600 no claro.
 
 ## Estados
 
